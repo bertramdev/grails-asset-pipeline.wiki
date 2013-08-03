@@ -34,7 +34,10 @@ ready: function() {
 Notice the '//=' comments at the top of the file? Those are where you would define your "manifest" or list of dependent files. Asset-pipeline (by default) supports 3 types of "require" directives. 
 * require_self - controls the location of which this current files contents will be placed.
 * require - requires a file given a relative path or absolute (if not found in relative path, the root is checked amongst all plugins)
-* require_tree - requires all files of similar content type in the specified directory and subdirectories (does not span plugins). And to include into your gsp file simply use the following tag:
+* require_tree - requires all files of similar content type in the specified directory and subdirectories (does not span plugins). 
+
+And to include into your gsp file simply use the following tag:
+
 ```html
 <asset:javascript src="application.js"/>
 ```
@@ -86,14 +89,14 @@ Because asset-pipeline doesn't preprocess your assets at startup, a significant 
 ### Extensibility
 With asset-pipeline it becomes easy to extend and define new asset types. Already here are a list of a few of the available extension plugins:
 
-* Coffee Grails Asset Pipeline (Coffeescript precompiler)
-* LESS Grails Asset Pipeline (LESS precompiler)
-* Handlebars Grails Asset Pipeline 
-* Ember Grails Asset Pipeline
+* [Coffee Grails Asset Pipeline (Coffeescript precompiler)](https://github.com/bertramdev/coffee-grails-asset-pipeline)
+* [LESS Grails Asset Pipeline (LESS precompiler)](https://github.com/bertramdev/less-grails-asset-pipeline)
+* [Handlebars Grails Asset Pipeline](https://github.com/bertramdev/handlebars-grails-asset-pipeline)
+* [Ember Grails Asset Pipeline](https://github.com/bertramdev/ember-grails-asset-pipeline)
 
 ### Conclusion
 While this was a rather winded article, by now you should have a good idea of the capabilities and ease of use to the asset pipeline. For more information check out the github or plugin page:
 
-[Asset Pipeline on Github](http://github.com/bertramdev/asset-pipeline)
-
+* [Asset Pipeline on Github](http://github.com/bertramdev/asset-pipeline)
+* [Asset Pipeline on Grails Plugins](http://grails.org/plugins/asset-pipeline)
 
