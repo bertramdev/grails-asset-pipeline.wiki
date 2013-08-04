@@ -64,7 +64,7 @@ author: MyApp.Association.BelongsTo(MyApp.Author)
 
 Notice in our book.js file we require author. And in our application js we require all models with `require_tree`. This little require will not cause a double inclusion and will insure a proper load order. This not only works with JavaScript, but with your CSS as well.
 
-### Assets in plugins.
+### Assets in plugins
 Assets in plugins are treated just like assets within your app, barring a few differences. The first, most important difference is that above all, your application assets take priority. If, for example, you have book.js in your assets directory and book.js in a plugins assets directory, your applications copy will take precedence and override the other file. The other difference is that the asset path for a plugin is both the `grails-app/assets` folder, and the `web-app` folder. This small difference was done to increase the usability if legacy plugins.
 
 ### Development Environment
