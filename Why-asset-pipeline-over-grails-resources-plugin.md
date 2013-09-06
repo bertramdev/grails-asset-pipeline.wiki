@@ -71,7 +71,7 @@ Assets in plugins are treated just like assets within your app, barring a few di
 In development mode. Your assets are compiled on the fly (for the case of Coffeescript and other compiled languages as well). You may think this is slow, but recent advancements in Rhino have made this much more performant. This means you don't have to wait for the resources plugin to detect your changes and it becomes instantly available. In development mode, your assets are also automatically included into your layout file individually based on the dependency tree of the file. This preserves order and allows for easy debugging.
 
 ### Production Environment
-In production, the asset-pipeline comes with some grails scripts for preparing for release. It is important that **BEFORE** creating your War file that you run `grails asset-precompile`. This script will iterate over your assets and generated compiled, gripped, and cache-digested, minified versions of your files in the `web-app/assets` folder. This folder is always checked for an existing asset before the asset-pipeline analyzes your source (**Note:** after you are done generating your War, you may want to delete this folder so you can continue using on the fly development).
+In production, the asset-pipeline compiles your assets on war create.  This script will iterate over your assets and generated compiled, gripped, and cache-digested, minified versions of your files in the `target/assets` folder. This folder is then copied into your war file.
 
 Once your application is deployed, your compiled assets are now automatically served by tomcat. Options also exist to automatically copy these assets out to an external path for serving via a CDN or different web server (i.e. nginx).
 
