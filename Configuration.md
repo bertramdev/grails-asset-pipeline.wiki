@@ -1,6 +1,6 @@
 Asset-Pipeline has several customizable options to tweak the compiler to suit your needs. Below is a list of the various configuration options and explanations for how to use them
 
-h3. Plugin Excludes/Includes
+### Plugin Excludes/Includes
 Certain files are not needed for compilation in production. This can be configured by using the provided configuration options:
 
 ```groovy
@@ -15,7 +15,7 @@ Or Exclude at the plugin level:
 ```
 Above you will notice the use of an includes. An includes allows you to override a specific file after the excludes scan has already been performed. The above example makes sure the `bootstrap.less` file can be compiled from the `twitter-bootstrap` plugin.
 
-h3. Minification
+### Minification
 
 The Asset-pipeline comes with the newer version of UglifyJs to minify your javascript assets. This is great for compression and a few options are provided to tune the minifier.
 
@@ -36,7 +36,7 @@ grails.assets.minifyOptions = [
 
 Above are the default values for the majority of uglify js. For specifics on what these options do please refer to the documentation for uglifyJs. It is worth noting that `mangle:true` is what mangles variable names and may need to be turned off using this information.
 
-h3. Overriding Mappings and asset tag lib Urls
+### Overriding Mappings and asset tag lib Urls
 In many cases you may want to change the url for which to include your static assets. This can be useful when using a CDN or perhaps even using Nginx to server your static assets.
 
 To change the url for your taglibs use the following configuration option:
