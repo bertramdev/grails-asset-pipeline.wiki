@@ -9,7 +9,7 @@ There are several advantages to using the asset-pipeline instead of the standard
 * Faster application startup time
 * Easy extensibility
 
-Before we get too far, it is important to note a few structural differences. The asset-pipeline, does not store it's files in your `web-app` directory, but rather a new directory generated in `grails-app/assets`. Within that directory are various subfolder a useful for organizing your assets. It is also nice to note that you can make these stu folders with whatever names you like and their contents are all still treated as if they are in the root structure (i.e. if I have a file `assets/libs/tinymce.js` and a file `assets/javascripts/application.js`. They are still considered as being in the same relative path as each other and application can require tinymce by simply writing `//=require tinymce`).
+Before we get too far, it is important to note a few structural differences. The asset-pipeline does not store its files in your `web-app` directory, but rather a new directory generated in `grails-app/assets`. Within that directory are various subfolder a useful for organizing your assets. It is also nice to note that you can make these subfolders with whatever names you like and their contents are all still treated as if they are in the root structure (i.e. if I have a file `assets/libs/tinymce.js` and a file `assets/javascripts/application.js`. They are still considered as being in the same relative path as each other and application can require tinymce by simply writing `//=require tinymce`).
 
 ### File Dependencies
 In asset-pipeline, your assets can define their own requirements. The idea being your manifest shouldn't be in a separate file that you have to keep jumping back to to maintain. Asset pipeline is also smart enough to detect doubly defined requirements and discern the correct order needed for your JavaScript or CSS to load correctly without double includes. First lets look at an example JavaScript application.js file:
@@ -87,7 +87,7 @@ grails {
 Because asset-pipeline doesn't preprocess your assets at startup, a significant portion of your load time goes away. It also becomes much quicker to deploy your applications and reduces the amount of downtime your server might have during the restart.
 
 ### Extensibility
-With asset-pipeline it becomes easy to extend and define new asset types. Already here are a list of a few of the available extension plugins:
+With asset-pipeline it becomes easy to extend and define new asset types. Here is a list of a few of the already available extension plugins:
 
 * [Coffee Grails Asset Pipeline (Coffeescript precompiler)](https://github.com/bertramdev/coffee-grails-asset-pipeline)
 * [LESS Grails Asset Pipeline (LESS precompiler)](https://github.com/bertramdev/less-grails-asset-pipeline)
@@ -95,7 +95,7 @@ With asset-pipeline it becomes easy to extend and define new asset types. Alread
 * [Ember Grails Asset Pipeline](https://github.com/bertramdev/ember-grails-asset-pipeline)
 
 ### Conclusion
-While this was a rather winded article, by now you should have a good idea of the capabilities and ease of use to the asset pipeline. For more information check out the github or plugin page:
+While this was a rather long-winded article, by now you should have a good idea of the capabilities and ease of use of the asset pipeline. For more information check out the github or plugin page:
 
 * [Asset Pipeline on Github](http://github.com/bertramdev/asset-pipeline)
 * [Asset Pipeline on Grails Plugins](http://grails.org/plugins/asset-pipeline)
